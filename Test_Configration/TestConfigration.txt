@@ -1,0 +1,5 @@
+url=https://demowebshop.tricentis.com/
+browser=Chrome
+username=xxxx@test.comm
+password=demowebshop
+timeout=15
